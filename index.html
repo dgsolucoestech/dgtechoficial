@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DG TECH - Suporte em TI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+  background: url("logo-header.png") no-repeat center top;
+  background-size: contain;
+  width: 100%;
+  height: 350px;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  background: #666;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* SEÇÕES */
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* BOTÃO WHATSAPP */
+.btn-whatsapp {
+  background: #25D366;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* SERVIÇOS */
+.services {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+  font-size: 14px;
+  text-align: left;
+}
+
+/* BOTÃO FLUTUANTE */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+  header {
+    height: 260px;
+  }
+
+  .menu {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .menu a {
+    width: 100%;
+    text-align: center;
+  }
+
+  section {
+    padding: 25px 15px;
+  }
+
+  .btn-whatsapp {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  iframe {
+    height: 250px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header></header>
+
+<nav class="menu">
+  <a href="#inicio">Início</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#localizacao">Localização</a>
+  <a href="#sobre">Sobre nós</a>
+</nav>
+
+<section id="inicio">
+  <h2>Suporte em TI com atendimento presencial e remoto</h2>
+  <p>📍 Atendemos todas as regiões de São Paulo</p>
+  <p>🕒 Horário: Seg à Sáb — 08h às 20h</p>
+
+  <a class="btn-whatsapp" href="https://wa.me/5511939006802" target="_blank">
+    Chamar no WhatsApp Agora
+  </a>
+</section>
+
+<section id="servicos">
+  <h2>Serviços</h2>
+
+  <div class="services">
+
+    <div class="card">📍 Atendimento presencial</div>
+    <div class="card">💻 Suporte remoto</div>
+    <div class="card">🛠️ Manutenção | Reparo</div>
+    <div class="card">📷 Instalação de câmeras | CFTV</div>
+
+    <div class="card">🛡️ Remoção de vírus | Proteção de dados</div>
+    <div class="card">💾 Backups | Recuperação de arquivos</div>
+    <div class="card">⚡ Formatação | Otimização</div>
+    <div class="card">🧼 Limpeza de PC e consoles | Troca de pasta térmica</div>
+
+    <div class="card">🔄 Atualização de BIOS | Instalação de softwares</div>
+    <div class="card">🎮 Montagem de PC gamers | Upgrades</div>
+    <div class="card">🏠 Automação residencial | Integração de dispositivos</div>
+    <div class="card">🌐 Infraestrutura | Redes</div>
+
+    <div class="card">🖨️ Instalação e manutenção de impressoras</div>
+    <div class="card">📊 Consultoria em TI</div>
+
+  </div>
+</section>
+
+<section id="localizacao">
+  <h2>Localização</h2>
+  <iframe 
+    src="https://www.google.com/maps?q=S%C3%A3o+Paulo&output=embed" 
+    width="100%" 
+    height="350" 
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy">
+  </iframe>
+</section>
+
+<section id="sobre">
+  <h2>Sobre nós</h2>
+  <p>
+    Fundada em 2026, a DG TECH é especializada em soluções completas de suporte em tecnologia da informação,
+    oferecendo atendimento rápido, seguro e personalizado. Nosso compromisso é proteger seus dados e
+    garantir o funcionamento ideal dos seus equipamentos.
+  </p>
+</section>
+
+<a class="whatsapp-float" href="https://wa.me/5511939006802" target="_blank">💬</a>
+
+</body>
+</html>
